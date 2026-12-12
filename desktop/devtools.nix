@@ -10,6 +10,7 @@
     inputs.claude-desktop.packages.${pkgs.stdenv.hostPlatform.system}.claude-desktop-fhs
     drawio
     git
+    heidisql
     opencode
     opencode-desktop
     python3

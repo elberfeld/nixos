@@ -75,7 +75,6 @@
         ./shared/base.nix
         ./shared/cachyos-kernel.nix
         ./shared/docker.nix
-        ./shared/heidisql.nix
         ./shared/lanzaboote.nix
         ./shared/powermgmt.nix
         ./shared/physicalmachine.nix

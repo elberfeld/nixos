@@ -9,7 +9,7 @@
     gcc.tune = "haswell";
   };
 
-  # Bootloader Settimgs
+  # Bootloader Settings
   boot.loader.efi.canTouchEfiVariables = true;
 
   # Use Systemd-Boot
